@@ -1,6 +1,6 @@
 // Buddy's on-phone speech to text (Parakeet): loads sherpa-onnx's C API, which Buddy downloads at runtime and finds
 // through LD_LIBRARY_PATH, loads the speech model once, then turns recordings into text until stdin closes.
-// Started by app.buddy.assistant.Parakeet as its own process. Build: native/build.sh → libbuddystt.so (a program)
+// Started by com.aifree.app.Parakeet as its own process. Build: native/build.sh → libbuddystt.so (a program)
 //   usage: libbuddystt.so <model dir> <threads> <sherpa-onnx version it was built against>
 //   in:  [4-byte big-endian n][n bytes of 16-bit little-endian mono PCM at 16 kHz] ... ; n == 0 or the end of stdin
 //        ends it (so it ends by itself when Buddy does)

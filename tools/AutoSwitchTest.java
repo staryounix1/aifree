@@ -1,4 +1,4 @@
-package app.buddy.assistant;
+package com.aifree.app;
 
 import com.sun.net.httpserver.HttpServer;
 

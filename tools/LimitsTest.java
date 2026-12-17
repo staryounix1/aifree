@@ -1,4 +1,4 @@
-package app.buddy.assistant;
+package com.aifree.app;
 
 import java.io.File;
 import java.nio.charset.StandardCharsets;
